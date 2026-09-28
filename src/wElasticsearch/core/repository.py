@@ -24,10 +24,12 @@ class WElasticsearch:
     def __init__(
         self,
         hosts: str = "http://localhost:9200",
+        forensic: bool = False,
         **kwargs,
     ):
         self._connection = ConnectionManager(hosts=hosts, **kwargs)
         self._index_manager = IndexManager(self._connection)
+        self.forensic = forensic
 
     @property
     def connection(self) -> ConnectionManager:
