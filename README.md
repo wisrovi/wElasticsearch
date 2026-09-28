@@ -11,6 +11,23 @@
 
 High-level Python library providing a clean, type-safe interface for Elasticsearch operations using Pydantic models for document schema definition.
 
+## Key Technologies & Dependencies
+
+`wElasticsearch` is built on modern, search & analytics database standards:
+- **Elasticsearch Official Python Client**: High-speed REST/async client for Elasticsearch cluster operations.
+- **Pydantic (v2)**: Document schema validation and mapping generation.
+- **Pytest**: Automated test suite execution.
+
+---
+
+## Enterprise Forensic Audit & Multi-Index Management
+
+`wElasticsearch` includes an automated ghost index system for forensic audit logging (`_forensic_audit_log`).
+
+- **Disabled by default**: Set `forensic=True` on `WElasticsearch(hosts=..., forensic=True)` to enable automatic audit logging across managed indices.
+- **Search Audit Trails**: Records every document mutation with pre-change (`before`) and post-change (`after`) JSON snapshots.
+- **Zero Schema Pollution**: Ghost audit indices are kept isolated per cluster space.
+
 ## Key Features
 
 - **Pydantic Integration** - Define document schema using Pydantic v2 models
